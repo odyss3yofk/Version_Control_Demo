@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BOBtrlhhMUu8PgtX1M9z_g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="uibank.uipath.com/welcome" CVScreenId="e9edd588-344f-4970-be64-cc97adc82f8c" CvTextArea="384, 333, 89, 19" CvTextArgument="login failed" CvType="Text" DesignTimeRectangle="347, 330, 165, 39" ElementType="Text" FullSelectorArgument="&lt;webctrl class='login-error' tag='DIV' /&gt;" Guid="cb8687cd-a60a-46ad-9c3c-af0d1560ebd3" ScopeSelectorArgument="&lt;html app='msedge.exe' title='UiBank-Welcome' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="19ce2360145c885767db6f35a96698d6.png" xmlns="">0VTcjFadZiEyHw2jYwDSttA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Highlight</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

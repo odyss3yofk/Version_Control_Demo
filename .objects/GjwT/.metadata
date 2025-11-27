@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge UiBank-Welcome",
+  "Type": "App",
+  "Id": "GjwT_iGbk0OrYMWDPaTV8w",
+  "Reference": "ZVuaMtPfT0yxAvBXswl_Ig/GjwT_iGbk0OrYMWDPaTV8w",
+  "Created": "2025-11-27T09:04:42.2718524Z",
+  "Updated": "2025-11-27T09:04:42.2718524Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

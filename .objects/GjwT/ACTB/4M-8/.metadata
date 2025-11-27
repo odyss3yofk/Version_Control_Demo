@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge UiBank-Welcome",
+  "Type": "Screen",
+  "Id": "4M-8m9an40iSc-faKIXKWw",
+  "Reference": "ZVuaMtPfT0yxAvBXswl_Ig/4M-8m9an40iSc-faKIXKWw",
+  "ParentRef": "ZVuaMtPfT0yxAvBXswl_Ig/ACTBoFxm2kWzfb5TwPTBeQ",
+  "Created": "2025-11-27T09:04:42.4160687Z",
+  "Updated": "2025-11-27T09:04:42.4160687Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
