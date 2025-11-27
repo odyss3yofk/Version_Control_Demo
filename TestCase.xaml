@@ -98,19 +98,19 @@
       <AssemblyReference>UiPath.Testing</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap:VirtualizedContainerService.HintSize="741,1847" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence sap:VirtualizedContainerService.HintSize="726,1839" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge UiBank-Welcome" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="602,1824" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="589f62fa-b5e9-4c87-a0d3-e29e7b8ce029" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge UiBank-Welcome" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="602,1816" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="589f62fa-b5e9-4c87-a0d3-e29e7b8ce029" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="568,1583" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="568,1575" sap2010:WorkflowViewState.IdRef="Sequence_2">
             <Sequence.Variables>
               <Variable x:TypeArguments="x:String" Name="login" />
             </Sequence.Variables>
@@ -210,7 +210,7 @@
                 </uix:VerifyExecutionOptions>
               </uix:NClick.VerifyOptions>
             </uix:NClick>
-            <uix:NHighlight Color="Gold" DisplayName="Highlight 'login failed'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="534,198" sap2010:WorkflowViewState.IdRef="NHighlight_1" ScopeIdentifier="589f62fa-b5e9-4c87-a0d3-e29e7b8ce029" Version="V5">
+            <uix:NHighlight Color="Gold" DisplayName="Highlight 'login failed'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="534,190" sap2010:WorkflowViewState.IdRef="NHighlight_1" ScopeIdentifier="589f62fa-b5e9-4c87-a0d3-e29e7b8ce029" Version="V5">
               <uix:NHighlight.Target>
                 <uix:TargetAnchorable BrowserURL="uibank.uipath.com/welcome" CVScreenId="e9edd588-344f-4970-be64-cc97adc82f8c" ContentHash="BOBtrlhhMUu8PgtX1M9z_g" CvTextArea="384, 333, 89, 19" CvTextArgument="login failed" CvType="Text" DesignTimeRectangle="347, 330, 165, 39" ElementType="Text" FullSelectorArgument="&lt;webctrl class='login-error' tag='DIV' /&gt;" Guid="cb8687cd-a60a-46ad-9c3c-af0d1560ebd3" InformativeScreenshot="19ce2360145c885767db6f35a96698d6.png" Reference="ZVuaMtPfT0yxAvBXswl_Ig/XvwMmV-0IEekQxbbDjhzFA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='UiBank-Welcome' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
               </uix:NHighlight.Target>
